@@ -1,0 +1,362 @@
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.links{
+    display: flex;
+    flex-direction: row;
+}
+
+.link{
+    margin-right: 50px;
+    text-decoration: none;
+    height: 30px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #263238;
+    cursor: pointer;
+}
+
+.head_button{
+width: 106px;
+height: 36px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+color: #000000;
+box-sizing: border-box;
+width: 220px;
+height: 70px;
+border: 2px solid #263238;
+border-radius: 5px;
+cursor: pointer;
+background: white;
+}
+
+article{
+    display: flex;
+    flex-direction: row;  
+    margin-top: 100px;
+}
+
+.article{
+    display: flex;
+    flex-direction: column;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 100px;
+}
+
+.art_title{
+width: 386px;
+height: 240px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 64px;
+line-height: 80px;
+color: #000000;
+}
+
+.art_text{
+width: 632px;
+height: 108px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+color: #8F95A5;
+margin-top: 42px;
+}
+
+.art_button{
+width: 203px;
+height: 54px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 36px;
+line-height: 54px;
+color: #FFFFFF;
+width: 438px;
+height: 118px;
+background: #263238;
+border-radius: 15px;
+margin-top: 42px;
+cursor: pointer;
+}
+
+.art_img{
+    margin: 200px;
+    scale: 1.5;
+    margin-top: 200px;
+}
+
+.skills_title{
+    display: flex;
+width: 124px;
+height: 80px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 48px;
+line-height: 80px;
+color: #000000;
+align-items: center;
+justify-content: center;
+margin-left: 1150px;
+}
+
+.skills{
+    display: flex;
+}
+.skill_element{
+    width: 320px;
+    margin: 200px;
+    background: #F5F5F5;
+    border-radius: 5px;
+    border-color: #263238;
+    margin-left: 275px;
+}
+
+.skill_title{
+width: 137px;
+height: 80px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 30px;
+line-height: 80px;
+color: #263238;
+margin: 15px;
+}
+
+.skill_text{
+height: 72px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+color: #8F95A5;
+width: 300px;
+margin-bottom: 45px;
+margin-left: 15px;
+}
+
+.skill_button{
+width: 115px;
+height: 30px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+color: #FFFFFF;
+width: 218px;
+height: 60px;
+background: #263238;
+border-radius: 5px;
+margin-bottom: 15px;
+margin-left: 15px;
+cursor: pointer;
+}
+
+.skill_img{
+    margin-left: 15px;
+}
+
+.about_title{
+width: 219px;
+height: 80px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 48px;
+line-height: 80px;
+color: #000000;
+margin-left: 200px;
+}
+
+.about_text{
+width: 635px;
+height: 240px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+color: #8F95A5;
+margin-left: 200px;
+margin-top: 100px;
+}
+
+.tandt{
+    display: flex;
+    flex-direction: column;
+}
+
+.about{
+    display: flex;
+}
+
+.about_img{
+    scale: 1.5;
+    margin-left: 700px;
+}
+
+.price_title{
+width: 372px;
+height: 48px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 30px;
+line-height: 48px;
+color: #263238;
+}
+
+.price_text{
+width: 500px;
+height: 90px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+color: #8F95A5;
+}
+
+.price{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+
+.price_element{
+    margin: 100px;
+    margin-left: 200px;
+    flex-direction: column;
+    display: flex;
+}
+
+.pricetitle{
+width: 169px;
+height: 80px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 48px;
+line-height: 80px;
+color: #000000;
+display: flex;
+align-items: center;
+}
+
+.price2{
+    display: flex;
+    flex-direction: row;
+}
+
+.contact_title{
+width: 269px;
+height: 80px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 48px;
+line-height: 80px;
+color: #000000;
+margin-left: 400px;
+}
+
+.contact_text{
+width: 776px;
+height: 60px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+color: #8F95A5;
+margin-left: 400px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: row;
+    margin-left: 300px;
+}
+
+.form_info{
+width: 450px;
+height: 80px;
+margin-top: 50px;
+margin-bottom: 50px;
+margin-left: 400px;
+}
+
+.form_button{
+width: 264px;
+height: 80px;
+background: #263238;
+border-radius: 10px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+color: #FFFFFF;
+margin-left: 400px;
+cursor: pointer;
+}
+
+.contact_img{
+    scale: 1.5;
+    margin-top: 120px;
+}
+
+.line{
+width: 1808px;
+height: 1px;
+background: #C4C4C4;
+margin-top: 100px;
+margin-left: 300px;
+}
+
+.terms{
+width: 776px;
+height: 36px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+color: #8F95A5;
+cursor: pointer;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.footer_logo{
+    margin-left: 100px;
+}
+
+.price_info{
+    cursor: pointer;
+}
